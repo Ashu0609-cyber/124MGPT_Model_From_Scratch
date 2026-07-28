@@ -159,8 +159,8 @@ Implementing the transformer from scratch provided invaluable insights into the 
 
 If you found this project helpful or have suggestions for improvement, feel free to connect!
 
-- **LinkedIn:** https://www.linkedin.com/in/your-profile
-- **GitHub:** https://github.com/yourusername
+- **LinkedIn:** www.linkedin.com/in/ashutosh-thakur-735673357
+- **GitHub:** https://github.com/Ashu0609-cyber
 
 ---
 
